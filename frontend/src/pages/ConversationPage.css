@@ -1,0 +1,57 @@
+.conversation-page { max-width: 1100px; }
+
+.conv-hero {
+  text-align: center;
+  padding: 40px 20px 36px;
+}
+
+.conv-eyebrow {
+  display: inline-flex;
+  padding: 4px 12px;
+  background: rgba(96,165,250,0.1);
+  border: 1px solid rgba(96,165,250,0.2);
+  border-radius: var(--radius-full);
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: #93c5fd;
+  margin-bottom: 16px;
+}
+
+.conv-hero h1 {
+  font-size: clamp(1.8rem, 4vw, 2.6rem);
+  font-weight: 400;
+  margin-bottom: 12px;
+}
+
+.conv-hero p {
+  font-size: 15px;
+  color: var(--text-secondary);
+  max-width: 460px;
+  margin: 0 auto;
+  line-height: 1.6;
+}
+
+.conv-layout {
+  display: grid;
+  grid-template-columns: 1fr 280px;
+  gap: 24px;
+  align-items: start;
+}
+
+.conv-main { min-width: 0; }
+
+.conv-sidebar {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  position: sticky;
+  top: 80px;
+}
+
+@media (max-width: 800px) {
+  .conv-layout { grid-template-columns: 1fr; }
+  .conv-sidebar { position: static; }
+  .conv-sidebar .sidebar-card:last-child { display: none; }
+}
